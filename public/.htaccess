@@ -1,0 +1,56 @@
+# Tarland Travel — Hostinger (Apache / LiteSpeed) Production Config
+Options -MultiViews -Indexes
+RewriteEngine On
+RewriteBase /
+
+# 1. Force HTTPS (safe behind Hostinger LiteSpeed / Cloudflare proxy)
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 2. Block direct access to sensitive dotfiles and source configs
+RewriteRule "(^|/)\.(?!well-known/)" - [F,L]
+<FilesMatch "(^\.env|package\.json|package-lock\.json|tsconfig\.json|server\.ts|schema\.sql)$">
+  Require all denied
+</FilesMatch>
+
+# 3. Serve existing static files and directories directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# 4. SPA Fallback: route all public, locale (/az, /en, /ru, /tr) & /admin URLs to index.html
+RewriteRule ^ index.html [L]
+
+# 5. Security Headers
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+  # Never aggressively cache the SPA entry HTML so new builds appear immediately
+  <FilesMatch "^index\.html$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+  </FilesMatch>
+</IfModule>
+
+# 6. Static Asset Caching
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# 7. Gzip Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css application/xml application/xhtml+xml application/rss+xml application/javascript application/json image/svg+xml
+</IfModule>

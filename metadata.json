@@ -1,0 +1,6 @@
+{
+  "name": "Tarland Travel",
+  "description": "Bakı, Azərbaycan mərkəzli premium turizm agentliyi platforması və çoxdilli CMS — xarici və daxili turlar, tur paketləri, viza dəstəyi və WhatsApp ilə sürətli sifariş.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

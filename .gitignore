@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+release/
+coverage/
+.DS_Store
+*.log
+logs/
+uploads/
+installed.lock
+.env*
+!.env.example
