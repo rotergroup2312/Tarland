@@ -12,7 +12,6 @@ import {
   MessageCircle,
   Newspaper,
   Phone,
-  Shield,
   ShoppingBag,
   User,
   X,
@@ -135,7 +134,7 @@ export const Header: React.FC = () => {
             })}
           </nav>
 
-          {/* Zone 3: Language Switcher + Primary WhatsApp CTA + Admin Icon */}
+          {/* Zone 3: Language Switcher + Primary WhatsApp CTA */}
           <div className="hidden lg:flex items-center gap-3 shrink-0">
             <LanguageDropdown
               locale={locale}
@@ -209,16 +208,6 @@ export const Header: React.FC = () => {
                 )}
               </button>
             )}
-
-            <button
-              type="button"
-              onClick={() => navigate('/admin')}
-              aria-label={t.nav.adminPanel}
-              title={t.nav.adminPanel}
-              className="w-10 h-10 rounded-xl bg-[#1f1c3b] border border-white/12 text-white/85 hover:text-[#119ec0] hover:border-[#119ec0]/50 flex items-center justify-center transition-colors shrink-0 cursor-pointer"
-            >
-              <Shield className="w-4 h-4" aria-hidden="true" />
-            </button>
           </div>
 
           {/* Mobile Menu Trigger */}
@@ -253,14 +242,6 @@ export const Header: React.FC = () => {
                 )}
               </button>
             )}
-            <button
-              type="button"
-              onClick={() => navigate('/admin')}
-              aria-label={t.nav.adminPanel}
-              className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-[#1f1c3b] border border-white/12 text-white flex items-center justify-center cursor-pointer"
-            >
-              <Shield className="w-4 h-4" aria-hidden="true" />
-            </button>
             <button
               type="button"
               onClick={() => setMobileOpen(true)}

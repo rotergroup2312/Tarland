@@ -33,8 +33,17 @@ export const AboutPage: React.FC = () => {
       <SeoUpdater title={t.about.seoTitle} description={t.about.seoDesc} />
 
       {/* Dark Hero */}
-      <section className="bg-[#17152d] text-white py-14 md:py-20">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden bg-[#17152d] text-white py-14 md:py-20">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <SafeImage
+            src={IMAGES.cappadocia}
+            alt=""
+            loading="eager"
+            className="w-full h-full object-cover opacity-40"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#17152d]/82 via-[#17152d]/74 to-[#17152d]" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs items={[{ label: t.nav.home, path: '/' }, { label: t.nav.about }]} dark />
 
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">

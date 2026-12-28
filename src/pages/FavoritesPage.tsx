@@ -1,7 +1,9 @@
 import React, { useMemo } from 'react';
 import { ArrowRight, Heart, UserCheck } from 'lucide-react';
 import { useTarland } from '../context/TarlandContext';
+import { IMAGES } from '../data/seedData';
 import { Breadcrumbs, SeoUpdater, TourCard } from '../components/ui/DesignSystem';
+import { SafeImage } from '../components/ui/SafeImage';
 
 export const FavoritesPage: React.FC = () => {
   const {
@@ -25,8 +27,17 @@ export const FavoritesPage: React.FC = () => {
     <div className="bg-[#fcf8ff] min-h-[70vh]">
       <SeoUpdater title={cDict.wishlistPageTitle} description={cDict.wishlistPageSubtitle} />
 
-      <section className="bg-[#17152d] text-white py-12 md:py-16 border-b border-white/10">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <section className="relative overflow-hidden bg-[#17152d] text-white py-12 md:py-16 border-b border-white/10">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <SafeImage
+            src={IMAGES.bali}
+            alt=""
+            loading="eager"
+            className="w-full h-full object-cover opacity-45"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#17152d]/82 via-[#17152d]/72 to-[#17152d]" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <Breadcrumbs
             dark
             items={[

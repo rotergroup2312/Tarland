@@ -105,10 +105,25 @@
   font-variant-numeric: tabular-nums;
 }
 
-.card-elevated {
-  background-color: #ffffff;
-  border: 1px solid rgba(23, 21, 45, 0.08);
-  box-shadow: 0 4px 6px -1px rgba(23, 21, 45, 0.04), 0 12px 24px -4px rgba(23, 21, 45, 0.08);
+@layer components {
+  .card-elevated {
+    background-color: #ffffff;
+    border: 1px solid rgba(23, 21, 45, 0.08);
+    box-shadow: 0 4px 6px -1px rgba(23, 21, 45, 0.04), 0 12px 24px -4px rgba(23, 21, 45, 0.08);
+  }
+
+  .input-brand {
+    background-color: #ffffff;
+    border: 1.5px solid rgba(23, 21, 45, 0.12);
+    border-radius: 12px;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+  }
+
+  .input-brand:focus {
+    border-color: #119ec0;
+    box-shadow: 0 0 0 3px rgba(17, 158, 192, 0.28);
+    outline: none;
+  }
 }
 
 .overlay-shadow {
@@ -125,19 +140,6 @@
 
 .photo-scrim {
   background: linear-gradient(to top, rgba(23, 21, 45, 0.88) 0%, rgba(23, 21, 45, 0.42) 45%, rgba(23, 21, 45, 0) 70%);
-}
-
-.input-brand {
-  background-color: #ffffff;
-  border: 1.5px solid rgba(23, 21, 45, 0.12);
-  border-radius: 12px;
-  transition: border-color 160ms ease, box-shadow 160ms ease;
-}
-
-.input-brand:focus {
-  border-color: #119ec0;
-  box-shadow: 0 0 0 3px rgba(17, 158, 192, 0.28);
-  outline: none;
 }
 
 .date-input-clean {

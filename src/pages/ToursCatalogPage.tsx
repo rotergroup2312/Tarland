@@ -7,6 +7,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useTarland } from '../context/TarlandContext';
+import { IMAGES } from '../data/seedData';
 import { translateKnownLabel } from '../data/seedTranslations';
 import {
   countActiveTourFilters,
@@ -24,6 +25,7 @@ import {
   TourCard,
 } from '../components/ui/DesignSystem';
 import { BrandSelect } from '../components/ui/BrandSelect';
+import { SafeImage } from '../components/ui/SafeImage';
 import {
   ToursFilterSidebar,
   type TourDurationBucket,
@@ -223,8 +225,17 @@ export const ToursCatalogPage: React.FC<{
       />
 
       {/* Dark Hero */}
-      <section className="bg-[#17152d] text-white pt-12 pb-20">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+      <section className="relative overflow-hidden bg-[#17152d] text-white pt-12 pb-20">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <SafeImage
+            src={IMAGES.swiss}
+            alt=""
+            loading="eager"
+            className="w-full h-full object-cover opacity-45"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#17152d]/82 via-[#17152d]/72 to-[#17152d]" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <Breadcrumbs items={[{ label: t.nav.home, path: '/' }, { label: t.nav.tours }]} dark />
           <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#119ec0]">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />

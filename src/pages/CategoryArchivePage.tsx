@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useTarland } from '../context/TarlandContext';
+import { IMAGES } from '../data/seedData';
 import { getLocalized } from '../utils/tarlandLogic';
 import { Breadcrumbs, SeoUpdater, TourCard } from '../components/ui/DesignSystem';
 import { SafeImage } from '../components/ui/SafeImage';
@@ -39,8 +40,17 @@ export const CategoryArchivePage: React.FC<{ slug: string }> = ({ slug }) => {
     <div>
       <SeoUpdater title={catName} description={catDesc} />
 
-      <section className="bg-[#17152d] text-white py-14">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+      <section className="relative overflow-hidden bg-[#17152d] text-white py-14">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <SafeImage
+            src={category.coverImage || IMAGES.amalfi}
+            alt=""
+            loading="eager"
+            className="w-full h-full object-cover opacity-45"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#17152d]/82 via-[#17152d]/72 to-[#17152d]" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <Breadcrumbs
             items={[
               { label: t.nav.home, path: '/' },

@@ -180,8 +180,17 @@ export const ContactPage: React.FC = () => {
       <SeoUpdater title={t.contact.seoTitle} description={t.contact.seoDesc} />
 
       {/* Dark Hero */}
-      <section className="bg-[#17152d] text-white pt-14 pb-24">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <section className="relative overflow-hidden bg-[#17152d] text-white pt-14 pb-24">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <SafeImage
+            src={IMAGES.office}
+            alt=""
+            loading="eager"
+            className="w-full h-full object-cover opacity-40"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#17152d]/82 via-[#17152d]/72 to-[#17152d]" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <Breadcrumbs items={[{ label: t.nav.home, path: '/' }, { label: t.nav.contact }]} dark />
           <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#119ec0]">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />

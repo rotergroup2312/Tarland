@@ -13,6 +13,7 @@ import {
   Stamp,
 } from 'lucide-react';
 import { useTarland } from '../context/TarlandContext';
+import { IMAGES } from '../data/seedData';
 import type { ServiceItem } from '../types/tarland';
 import { getLocalized } from '../utils/tarlandLogic';
 import {
@@ -62,8 +63,17 @@ export const ServicesPage: React.FC<{ slug?: string }> = ({ slug }) => {
       <div>
         <SeoUpdater title={title} description={getLocalized(service.summary, locale)} />
 
-        <section className="bg-[#17152d] text-white py-14">
-          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <section className="relative overflow-hidden bg-[#17152d] text-white py-14">
+          <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+            <SafeImage
+              src={service.coverImage || IMAGES.dubai}
+              alt=""
+              loading="eager"
+              className="w-full h-full object-cover opacity-35"
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-[#17152d]/84 via-[#17152d]/75 to-[#17152d]" />
+          </div>
+          <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
             <Breadcrumbs
               items={[
                 { label: t.nav.home, path: '/' },
@@ -165,8 +175,17 @@ export const ServicesPage: React.FC<{ slug?: string }> = ({ slug }) => {
     <div>
       <SeoUpdater title={t.services.seoTitle} description={t.services.seoDesc} />
 
-      <section className="bg-[#17152d] text-white py-14 md:py-16">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <section className="relative overflow-hidden bg-[#17152d] text-white py-14 md:py-16">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <SafeImage
+            src={IMAGES.dubai}
+            alt=""
+            loading="eager"
+            className="w-full h-full object-cover opacity-45"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#17152d]/82 via-[#17152d]/72 to-[#17152d]" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
           <Breadcrumbs items={[{ label: t.nav.home, path: '/' }, { label: t.nav.services }]} dark />
           <h1 className="text-3xl sm:text-4xl font-bold">{t.services.heroTitle}</h1>
           <p className="text-[15px] text-white/75 max-w-2xl">
