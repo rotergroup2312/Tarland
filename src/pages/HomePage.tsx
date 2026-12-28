@@ -168,7 +168,7 @@ export const HomePage: React.FC<{ onApplySearch: (filters: HeroSearchFilters) =>
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <SafeImage
             src={IMAGES.amalfi}
-            alt={`${t.home.destItaly} — MyTravel`}
+            alt={`${t.home.destItaly} — Tarland Travel`}
             loading="eager"
             className="w-full h-full object-cover opacity-55"
           />
@@ -311,7 +311,7 @@ export const HomePage: React.FC<{ onApplySearch: (filters: HeroSearchFilters) =>
         </div>
       </section>
 
-      {/* 2. Why MyTravel */}
+      {/* 2. Why Tarland Travel */}
       <section className="py-14 md:py-20 bg-white">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader

@@ -18,7 +18,7 @@ export const DEFAULT_BRAND_LOGOS: BrandLogoSettings = {
   showWhiteBackdropOnDark: true,
   displayMode: 'text',
   slotModes: {},
-  brandText: 'MyTravel',
+  brandText: 'Tarland Travel',
   brandSubtext: '',
 };
 
@@ -133,7 +133,7 @@ export function resolveBrandDisplayText(
   if (custom) return custom;
   const siteName = (settings?.siteName || '').trim();
   if (siteName) return siteName;
-  return 'MyTravel';
+  return 'Tarland Travel';
 }
 
 export function splitBrandWordmark(raw: string): {
@@ -141,7 +141,7 @@ export function splitBrandWordmark(raw: string): {
   accent: string;
   suffix: string;
 } {
-  const text = raw.trim() || 'MyTravel';
+  const text = raw.trim() || 'Tarland Travel';
   const atIdx = text.indexOf('@');
   if (atIdx > 0 && atIdx < text.length - 1) {
     return {

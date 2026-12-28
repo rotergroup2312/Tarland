@@ -1514,7 +1514,7 @@ async function startServer() {
         .status(404)
         .type('html')
         .send(
-          '<!doctype html><html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 — Səhifə tapılmadı | MyTravel</title><style>body{font-family:system-ui,-apple-system,sans-serif;background:#fcf8ff;color:#17152d;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px}main{max-width:440px;text-align:center;background:#fff;border:1px solid rgba(23,21,45,.1);border-radius:20px;padding:32px;box-shadow:0 20px 50px rgba(23,21,45,.08)}h1{font-size:48px;margin:0 0 8px;color:#119ec0}p{color:#8a88a0;line-height:1.5}a{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:12px;background:#119ec0;color:#fff;text-decoration:none;font-weight:600}</style></head><body><main><h1>404</h1><h2>Səhifə tapılmadı</h2><p>Qeydiyyat səhifəsi platformada aktiv deyil.</p><a href="/">Ana səhifəyə qayıt</a></main></body></html>'
+          '<!doctype html><html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 — Səhifə tapılmadı | Tarland Travel</title><style>body{font-family:system-ui,-apple-system,sans-serif;background:#fcf8ff;color:#17152d;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px}main{max-width:440px;text-align:center;background:#fff;border:1px solid rgba(23,21,45,.1);border-radius:20px;padding:32px;box-shadow:0 20px 50px rgba(23,21,45,.08)}h1{font-size:48px;margin:0 0 8px;color:#119ec0}p{color:#8a88a0;line-height:1.5}a{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:12px;background:#119ec0;color:#fff;text-decoration:none;font-weight:600}</style></head><body><main><h1>404</h1><h2>Səhifə tapılmadı</h2><p>Qeydiyyat səhifəsi platformada aktiv deyil.</p><a href="/">Ana səhifəyə qayıt</a></main></body></html>'
         );
     }
   );
@@ -1541,11 +1541,11 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`[MyTravel] Server port ${PORT} üzərində işləyir (${IS_PROD ? 'production' : 'development'}).`);
+    console.log(`[Tarland Travel] Server port ${PORT} üzərində işləyir (${IS_PROD ? 'production' : 'development'}).`);
   });
 }
 
 startServer().catch((err) => {
-  console.error('[MyTravel] Server başlanmadı:', err);
+  console.error('[Tarland Travel] Server başlanmadı:', err);
   process.exit(1);
 });

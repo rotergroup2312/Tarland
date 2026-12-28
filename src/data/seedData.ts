@@ -29,7 +29,7 @@ export const IMAGES = {
 } as const;
 
 export const SEED_SETTINGS: SiteSettings = {
-  siteName: 'MyTravel',
+  siteName: 'Tarland Travel',
   tagline: {
     az: 'Dünyanı bizimlə kəşf edin. Unudulmaz səyahətlər və fərdi turlar.',
     en: 'Discover the world with us. Unforgettable journeys and bespoke tours.',
@@ -38,7 +38,7 @@ export const SEED_SETTINGS: SiteSettings = {
   },
   whatsappNumber: '994502001190',
   whatsappTemplate:
-    'Salam MyTravel! Saytdan sifariş göndərirəm:\n• Tur / Xidmət: {itemTitle}\n• Link: {itemUrl}\n• Qiymət: {price}\n• Seçilmiş tarix: {travelDate}\n• Nəfər sayı: {guests}\n• Müştəri: {customerName} ({customerPhone})\n• Qeyd: {note}',
+    'Salam Tarland Travel! Saytdan sifariş göndərirəm:\n• Tur / Xidmət: {itemTitle}\n• Link: {itemUrl}\n• Qiymət: {price}\n• Seçilmiş tarix: {travelDate}\n• Nəfər sayı: {guests}\n• Müştəri: {customerName} ({customerPhone})\n• Qeyd: {note}',
   phone: '+994 12 598 00 20',
   mobilePhone: '+994 50 200 11 90',
   email: 'info@mytravel.az',
@@ -91,7 +91,7 @@ export const SEED_SETTINGS: SiteSettings = {
     showWhiteBackdropOnDark: true,
     displayMode: 'text',
     slotModes: {},
-    brandText: 'MyTravel',
+    brandText: 'Tarland Travel',
     brandSubtext: '',
   },
   analyticsId: 'G-MYTRAVEL2026',
@@ -129,9 +129,9 @@ export const SEED_PAGE_BLOCKS: PageBlocks = {
     tr: '2016’dan beri Bakü’den dünyaya açılan güvenilir seyahat köprüsü',
   },
   aboutStoryBody: {
-    az: 'MyTravel olaraq ilk günümüzdən məqsədimiz yalnız bilet və otel satmaq deyil, hər bir qonağımızın səyahətini stresssiz, təhlükəsiz və yaddaşlarda qalan estetik təcrübəyə çevirmək olub. 10 il ərzində 25,000-dən çox fərdi və korporativ müştərimizə 80-dən artıq ölkədə qüsursuz xidmət göstərmişik.',
-    en: 'Since day one, MyTravel has focused on transforming travel from logistics into effortless, memorable journeys. Over 10 years, we have guided more than 25,000 leisure and corporate clients across 80+ countries.',
-    ru: 'С первого дня MyTravel создаёт не просто поездки, а продуманные и комфортные путешествия. За 10 лет мы организовали туры для более чем 25 000 клиентов в 80+ странах.',
+    az: 'Tarland Travel olaraq ilk günümüzdən məqsədimiz yalnız bilet və otel satmaq deyil, hər bir qonağımızın səyahətini stresssiz, təhlükəsiz və yaddaşlarda qalan estetik təcrübəyə çevirmək olub. 10 il ərzində 25,000-dən çox fərdi və korporativ müştərimizə 80-dən artıq ölkədə qüsursuz xidmət göstərmişik.',
+    en: 'Since day one, Tarland Travel has focused on transforming travel from logistics into effortless, memorable journeys. Over 10 years, we have guided more than 25,000 leisure and corporate clients across 80+ countries.',
+    ru: 'С первого дня Tarland Travel создаёт не просто поездки, а продуманные и комфортные путешествия. За 10 лет мы организовали туры для более чем 25 000 клиентов в 80+ странах.',
     tr: 'İlk günden bu yana amacımız yalnızca bilet ve otel değil, kusursuz ve unutulmaz seyahat deneyimleri tasarlamak oldu. 10 yılda 25.000’den fazla misafirimizi 80+ ülkeyle buluşturduk.',
   },
   aboutMission: {
@@ -1145,7 +1145,7 @@ export const SEED_POSTS: BlogPost[] = localizeSeedTree<BlogPost[]>([
       en: 'Avoid the top mistakes when applying at European embassies in Baku and maximize your approval rate.',
     },
     content: {
-      az: 'Avropaya səyahət planlaşdıran Azərbaycan vətəndaşları üçün Şengen vizasının düzgün hazırlanması səfərin ən vacib mərhələsidir.\n\n1. İş yerindən arayış və bank çıxarışı: Son 3 ayın əməkhaqqı hərəkəti və səfər günlərinə uyğun kifayət qədər balans (günlük minimum 70–100 € ekvivalenti) göstərilməlidir.\n\n2. Real marşrut və təsdiqli otel bronu: Səfirliklər məntiqli uçuş ardıcıllığına və ləğv edilməmiş otel təsdiqlərinə xüsusi diqqət yetirir.\n\n3. Səyahət sığortası: Minimum 30,000 € təminatlı və bütün Şengen zonasını əhatə edən polis təqdim edilməlidir.\n\nMyTravel viza mütəxəssisləri sənədlərinizi müraciətdən əvvəl tam yoxlayır, səfirlik görüşünü təyin edir və sizi hər mərhələdə müşayiət edir.',
+      az: 'Avropaya səyahət planlaşdıran Azərbaycan vətəndaşları üçün Şengen vizasının düzgün hazırlanması səfərin ən vacib mərhələsidir.\n\n1. İş yerindən arayış və bank çıxarışı: Son 3 ayın əməkhaqqı hərəkəti və səfər günlərinə uyğun kifayət qədər balans (günlük minimum 70–100 € ekvivalenti) göstərilməlidir.\n\n2. Real marşrut və təsdiqli otel bronu: Səfirliklər məntiqli uçuş ardıcıllığına və ləğv edilməmiş otel təsdiqlərinə xüsusi diqqət yetirir.\n\n3. Səyahət sığortası: Minimum 30,000 € təminatlı və bütün Şengen zonasını əhatə edən polis təqdim edilməlidir.\n\nTarland Travel viza mütəxəssisləri sənədlərinizi müraciətdən əvvəl tam yoxlayır, səfirlik görüşünü təyin edir və sizi hər mərhələdə müşayiət edir.',
       en: 'Preparing a flawless Schengen visa file starts with consistent employment proof, clear 3-month bank statements, verified hotel reservations, and 30,000 EUR travel insurance.',
     },
     coverImage: IMAGES.amalfi,
@@ -1221,7 +1221,7 @@ export const SEED_POSTS: BlogPost[] = localizeSeedTree<BlogPost[]>([
       en: 'Compare ski slopes, mountain hotels, family activities, and culinary stops across Qusar and Gabala.',
     },
     content: {
-      az: 'Şahdağ geniş xizək trasları və Alp üslublu şale otelləri ilə idman həvəskarlarının, Qəbələ Tufandağ isə meşə mənzərəli kanat yolları və Nohurgöl sakitliyi ilə ailələrin sevimlisidir.\n\nMyTravel-in 3 günlük kombinə edilmiş VIP marşrutu ilə hər iki kurortu tək səfərdə kəşf edə bilərsiniz.',
+      az: 'Şahdağ geniş xizək trasları və Alp üslublu şale otelləri ilə idman həvəskarlarının, Qəbələ Tufandağ isə meşə mənzərəli kanat yolları və Nohurgöl sakitliyi ilə ailələrin sevimlisidir.\n\nTarland Travel-in 3 günlük kombinə edilmiş VIP marşrutu ilə hər iki kurortu tək səfərdə kəşf edə bilərsiniz.',
       en: 'Shahdag excels in ski variety and alpine chalets, while Gabala shines with scenic cable cars and forest tranquility.',
     },
     coverImage: IMAGES.shahdag,
@@ -1278,8 +1278,8 @@ export const SEED_TESTIMONIALS: Testimonial[] = localizeSeedTree<Testimonial[]>(
     tourTitle: 'Möhtəşəm Bali & Sinqapur Tropik Səyahəti',
     rating: 5,
     quote: {
-      az: 'Bal ayımızı MyTravel-ə etibar etdik və gözləntilərimizdən qat-qat artıq qarşılandı. Ubuddakı özəl hovuzlu villa və 7/24 WhatsApp dəstəyi bizi özümüzü tam təhlükəsiz hiss etdirdi.',
-      en: 'We trusted MyTravel with our honeymoon and they exceeded every expectation. The private Ubud villa and 24/7 WhatsApp care were unmatched.',
+      az: 'Bal ayımızı Tarland Travel-ə etibar etdik və gözləntilərimizdən qat-qat artıq qarşılandı. Ubuddakı özəl hovuzlu villa və 7/24 WhatsApp dəstəyi bizi özümüzü tam təhlükəsiz hiss etdirdi.',
+      en: 'We trusted Tarland Travel with our honeymoon and they exceeded every expectation. The private Ubud villa and 24/7 WhatsApp care were unmatched.',
     },
     date: 'Fevral 2026',
   },
@@ -1316,7 +1316,7 @@ export const SEED_FAQS: FaqItem[] = localizeSeedTree<FaqItem[]>([
       en: 'Is the Schengen embassy fee included in the tour price?',
     },
     answer: {
-      az: 'MyTravel tərəfindən tam viza sənədləşmə dəstəyi, anket doldurulması, görüş təyini və bron təsdiqləri tur qiymətinə daxildir. Yalnız səfirliyin rəsmi dövlət rüsumu (35 €) müraciət zamanı birbaşa səfirliyə və ya VFS mərkəzinə ödənilir.',
+      az: 'Tarland Travel tərəfindən tam viza sənədləşmə dəstəyi, anket doldurulması, görüş təyini və bron təsdiqləri tur qiymətinə daxildir. Yalnız səfirliyin rəsmi dövlət rüsumu (35 €) müraciət zamanı birbaşa səfirliyə və ya VFS mərkəzinə ödənilir.',
       en: 'Full document preparation, appointment booking, and confirmations are included. Only the official embassy fee (35 EUR) is paid directly at submission.',
     },
   },
@@ -1415,7 +1415,7 @@ export const SEED_PARTNERS = [
 ];
 
 export const SEED_MEDIA: MediaAsset[] = [
-  { id: 'med-logo', title: 'MyTravel İkonu', url: '/favicon.svg', alt: 'MyTravel brend ikonu', category: 'Brend', createdAt: '2026-04-01' },
+  { id: 'med-logo', title: 'Tarland Travel İkonu', url: '/favicon.svg', alt: 'Tarland Travel brend ikonu', category: 'Brend', createdAt: '2026-04-01' },
   { id: 'med-1', title: 'Amalfi Sahili (Hero)', url: IMAGES.amalfi, alt: 'İtaliya Amalfi sahili axşam mənzərəsi', category: 'Avropa', createdAt: '2026-04-01' },
   { id: 'med-2', title: 'İsveçrə Alpları Qatarı', url: IMAGES.swiss, alt: 'İsveçrə Alpları göl və panoramik qatar', category: 'Avropa', createdAt: '2026-04-02' },
   { id: 'med-3', title: 'Kapadokya Hava Şarları', url: IMAGES.cappadocia, alt: 'Kapadokyada sübh vaxtı hava şarları', category: 'Türkiyə', createdAt: '2026-04-03' },
@@ -1423,7 +1423,7 @@ export const SEED_MEDIA: MediaAsset[] = [
   { id: 'med-5', title: 'Bali Ubud Sonsuzluq Hovuzu', url: IMAGES.bali, alt: 'Bali Ubud tropik kurort hovuzu', category: 'Asiya', createdAt: '2026-04-05' },
   { id: 'med-6', title: 'Şahdağ Qış Kurortu', url: IMAGES.shahdag, alt: 'Azərbaycan Şahdağ qış dağ şaleləri', category: 'Azərbaycan', createdAt: '2026-04-06' },
   { id: 'med-7', title: 'Kioto Sakura Mövsümü', url: IMAGES.japan, alt: 'Yaponiya Kioto albalı çiçəkləri və paqoda', category: 'Asiya', createdAt: '2026-04-07' },
-  { id: 'med-8', title: 'MyTravel Bakı Baş Ofis', url: IMAGES.office, alt: 'Bakı Nizami küçəsi MyTravel ofisi', category: 'Ofis', createdAt: '2026-04-08' },
+  { id: 'med-8', title: 'Tarland Travel Bakı Baş Ofis', url: IMAGES.office, alt: 'Bakı Nizami küçəsi Tarland Travel ofisi', category: 'Ofis', createdAt: '2026-04-08' },
 ];
 
 export const SEED_ORDERS: WhatsAppOrder[] = [
@@ -1544,7 +1544,7 @@ export const SEED_COMMENTS: BlogComment[] = [
     id: 'cmt-1',
     postId: 'post-sengen-2026',
     authorName: 'Murad Vəliyev',
-    body: 'Çox aydın və faydalı bələdçidir. Keçən ay MyTravel vasitəsilə İtaliya vizamı 9 iş gününə problemsiz aldım.',
+    body: 'Çox aydın və faydalı bələdçidir. Keçən ay Tarland Travel vasitəsilə İtaliya vizamı 9 iş gününə problemsiz aldım.',
     status: 'approved',
     createdAt: '2026-04-19T12:00:00Z',
   },

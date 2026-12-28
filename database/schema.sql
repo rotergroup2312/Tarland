@@ -1,4 +1,4 @@
--- MyTravel — MySQL 8.0 / MariaDB 10.6+ Veritabanı Şeması
+-- Tarland Travel — MySQL 8.0 / MariaDB 10.6+ Veritabanı Şeması
 -- Karakter seti: utf8mb4_unicode_ci (Azərbaycan ə ğ ı ö ü ç ş tam dəstəyi)
 
 SET NAMES utf8mb4;

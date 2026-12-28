@@ -30,9 +30,9 @@ test('normalizeExternalUrl upgrades bare domains and rejects unsafe protocols', 
   assert.equal(normalizeExternalUrl('   '), '');
 });
 
-test('normalizeBrandLogos falls back to default MyTravel icon and text displayMode for empty or unsafe slots', () => {
+test('normalizeBrandLogos falls back to default Tarland Travel icon and text displayMode for empty or unsafe slots', () => {
   const normalized = normalizeBrandLogos({
-    siteName: 'MyTravel',
+    siteName: 'Tarland Travel',
     logos: {
       navbarLogo: 'https://cdn.mytravel.az/nav.png',
       footerLogo: 'javascript:alert(1)',
@@ -54,7 +54,7 @@ test('normalizeBrandLogos falls back to default MyTravel icon and text displayMo
 
 test('resolveBrandSlotDisplayMode and resolveBrandDisplayText support text ("Ad") logo mode and fallbacks', () => {
   const textLogos = normalizeBrandLogos({
-    siteName: 'MyTravel',
+    siteName: 'Tarland Travel',
     logos: {
       navbarLogo: DEFAULT_BRAND_LOGO_URL,
       footerLogo: DEFAULT_BRAND_LOGO_URL,
@@ -92,7 +92,7 @@ test('resolveBrandSlotDisplayMode and resolveBrandDisplayText support text ("Ad"
   );
   assert.equal(
     resolveBrandDisplayText({ siteName: '', logos: { ...textLogos, brandText: '' } }),
-    'MyTravel'
+    'Tarland Travel'
   );
 });
 
@@ -102,13 +102,13 @@ test('splitBrandWordmark highlights @ and multi-word accents cleanly', () => {
     accent: '@',
     suffix: 'travel',
   });
-  assert.deepEqual(splitBrandWordmark('MyTravel Agency'), {
-    prefix: 'MyTravel ',
-    accent: 'Agency',
+  assert.deepEqual(splitBrandWordmark('Tarland Travel'), {
+    prefix: 'Tarland ',
+    accent: 'Travel',
     suffix: '',
   });
-  assert.deepEqual(splitBrandWordmark('MyTravel'), {
-    prefix: 'MyTravel',
+  assert.deepEqual(splitBrandWordmark('Tarland'), {
+    prefix: 'Tarland',
     accent: '',
     suffix: '',
   });

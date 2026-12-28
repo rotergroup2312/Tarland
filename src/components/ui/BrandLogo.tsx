@@ -65,7 +65,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       ? showBackdropOverride
       : logos.showWhiteBackdropOnDark;
 
-  const altText = ctx?.settings?.siteName || 'MyTravel';
+  const altText = ctx?.settings?.siteName || 'Tarland Travel';
   const heightClass = size === 'sm' ? 'h-8' : size === 'lg' ? 'h-12' : 'h-10';
 
   if (effectiveMode === 'text') {

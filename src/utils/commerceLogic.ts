@@ -250,7 +250,7 @@ export function buildCartWhatsAppUrl(params: {
   });
 
   const message = [
-    'Salam! MyTravel üzərindən sifariş vermək istəyirəm:',
+    'Salam! Tarland Travel üzərindən sifariş vermək istəyirəm:',
     ...lines,
     `Cəmi sərnişin: ${totalGuests}`,
     `Ümumi məbləğ: ${formatAzn(totalAmount)}`,

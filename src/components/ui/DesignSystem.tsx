@@ -608,7 +608,7 @@ export const SeoUpdater: React.FC<{
   jsonLd?: Record<string, unknown>;
 }> = ({ title, description, jsonLd }) => {
   const ctx = useTarlandOptional();
-  const siteName = ctx?.settings?.siteName?.trim() || 'MyTravel';
+  const siteName = ctx?.settings?.siteName?.trim() || 'Tarland Travel';
 
   useEffect(() => {
     document.title = `${title} | ${siteName}`;

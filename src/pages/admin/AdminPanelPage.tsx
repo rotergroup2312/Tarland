@@ -396,8 +396,8 @@ export const AdminPanelPage: React.FC = () => {
     return (
       <div className="mobile-center-shell min-h-screen bg-[#17152d] text-white p-4 sm:p-6">
         <SeoUpdater
-          title="İdarə Panelinə Giriş — MyTravel CMS"
-          description="MyTravel MySQL əsaslı turlar, sifarişlər və məzmun idarəetmə panelinə təhlükəsiz giriş."
+          title="İdarə Panelinə Giriş — Tarland Travel CMS"
+          description="Tarland Travel MySQL əsaslı turlar, sifarişlər və məzmun idarəetmə panelinə təhlükəsiz giriş."
         />
         <div className="w-full max-w-md mx-auto rounded-2xl bg-[#1f1c3b] border border-white/10 p-6 sm:p-8 overlay-shadow space-y-6">
           <div className="flex items-center justify-between gap-3">
@@ -526,8 +526,8 @@ export const AdminPanelPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#fcf8ff] text-[#17152d] flex">
       <SeoUpdater
-        title="MyTravel — Admin CMS"
-        description="MyTravel idarə paneli."
+        title="Tarland Travel — Admin CMS"
+        description="Tarland Travel idarə paneli."
       />
 
       {/* Mobile sidebar backdrop */}
@@ -549,7 +549,7 @@ export const AdminPanelPage: React.FC = () => {
             type="button"
             onClick={() => navigate('/')}
             className="flex flex-col items-start gap-1.5 text-left cursor-pointer"
-            aria-label="MyTravel — Ana səhifə"
+            aria-label="Tarland Travel — Ana səhifə"
           >
             <BrandLogo slot="admin" surface="dark" size="sm" />
             <p className="text-[11px] font-medium text-white/60 pl-0.5">
@@ -658,7 +658,7 @@ export const AdminPanelPage: React.FC = () => {
                 {NAV_ITEMS.find((i) => i.id === section)?.label}
               </h1>
               <p className="text-xs text-[#8a88a0] hidden sm:block">
-                MyTravel MySQL CMS •{' '}
+                Tarland Travel MySQL CMS •{' '}
                 {authStatus.mysqlConnected ? 'MySQL Bağlı' : 'Lokal Önizləmə'} • Valyuta: AZN (₼)
               </p>
             </div>

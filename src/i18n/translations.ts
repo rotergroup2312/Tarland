@@ -520,7 +520,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       closeMenu: 'Menyunu bağla',
       mainMenuAria: 'Əsas menyu',
       mobileMenuAria: 'Mobil menyu',
-      homeAria: 'MyTravel — Ana səhifə',
+      homeAria: 'Tarland Travel — Ana səhifə',
       quickOrderTitle: 'Ümumi Tur & Səyahət Sifarişi',
     },
     common: {
@@ -582,8 +582,8 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     home: {
       seoTitle: 'Ana səhifə — Xarici və Daxili Turlar',
       seoDesc:
-        'MyTravel — Bakıdan Avropa, Dubay, Türkiyə, Bali və Azərbaycanın bölgələrinə premium turlar və paketlər.',
-      whyTitle: 'Niyə Məhz MyTravel?',
+        'Tarland Travel — Bakıdan Avropa, Dubay, Türkiyə, Bali və Azərbaycanın bölgələrinə premium turlar və paketlər.',
+      whyTitle: 'Niyə Məhz Tarland Travel?',
       whySubtitle: 'Hər səyahətdə şəffaf qiymət, rəsmi zəmanət və 7/24 fərdi qayğı.',
       whyKicker: 'Üstünlüklərimiz',
       whyItems: [
@@ -665,7 +665,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     },
     about: {
       seoTitle: 'Haqqımızda',
-      seoDesc: 'MyTravel — 2016-cı ildən Bakıda fəaliyyət göstərən IATA akkreditəli premium turizm agentliyi.',
+      seoDesc: 'Tarland Travel — 2016-cı ildən Bakıda fəaliyyət göstərən IATA akkreditəli premium turizm agentliyi.',
       heroKicker: 'Etibarlı – Yerli Turizm Agentliyi',
       heroTitle: 'Dünyanı Kəşf Etməyiniz Üçün Etibarlı Bələdçiniz',
       directConsultBtn: 'Birbaşa Məsləhət Alın',
@@ -710,7 +710,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
         },
       ],
       timelineKicker: 'İnkişaf Yolumuz',
-      timelineTitle: 'Rəqəmlərlə MyTravel',
+      timelineTitle: 'Rəqəmlərlə Tarland Travel',
       timeline: [
         {
           year: '2016',
@@ -945,7 +945,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     contact: {
       seoTitle: 'Əlaqə',
       seoDesc:
-        'MyTravel Bakı baş ofisi — Nizami küçəsi 142. 7/24 WhatsApp dəstəyi, tur sorğusu və fərdi tur sifarişi.',
+        'Tarland Travel Bakı baş ofisi — Nizami küçəsi 142. 7/24 WhatsApp dəstəyi, tur sorğusu və fərdi tur sifarişi.',
       heroBadge: '7/24 Peşəkar Dəstək Xidməti',
       heroTitlePre: 'Bizimlə ',
       heroTitleAccent: 'Əlaqə',
@@ -999,7 +999,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       writeWhatsappNowBtn: 'WhatsApp ilə dərhal yazın',
       waDirectTitle: 'WhatsApp Birbaşa Müraciət',
       officeLocationKicker: 'Baş Ofis Mövqeyi',
-      headOfficeName: 'MyTravel Baş Ofis',
+      headOfficeName: 'Tarland Travel Baş Ofis',
       nearbyMetro: 'Yaxınlıqdakı metro: 28 May və Sahil stansiyaları (6 dəq piyada)',
       parkingNote: 'Qonaqlar üçün ofis önündə parklanma mövcuddur.',
       guestLoungeTitle: 'Bakı Qonaq Otağımız',
@@ -1056,7 +1056,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       contactTitle: 'Əlaqə & Bülleten',
       privacy: 'Məxfilik siyasəti',
       terms: 'İstifadə qaydaları',
-      rights: '© 2026 MyTravel. Bütün hüquqlar qorunur.',
+      rights: '© 2026 Tarland Travel. Bütün hüquqlar qorunur.',
       visaSupport: 'Viza dəstəyi',
       telLabel: 'Tel:',
       newsletterHeading: 'Kampaniya & Endirim Bülleteni',
@@ -1153,7 +1153,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       closeMenu: 'Close menu',
       mainMenuAria: 'Primary navigation',
       mobileMenuAria: 'Mobile navigation',
-      homeAria: 'MyTravel — Home',
+      homeAria: 'Tarland Travel — Home',
       quickOrderTitle: 'General Tour & Travel Order',
     },
     common: {
@@ -1214,8 +1214,8 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     home: {
       seoTitle: 'Home — International & Domestic Tours',
       seoDesc:
-        'MyTravel — Premier international and domestic tours from Baku to Europe, Dubai, Turkey, Bali, and Azerbaijan.',
-      whyTitle: 'Why Choose MyTravel?',
+        'Tarland Travel — Premier international and domestic tours from Baku to Europe, Dubai, Turkey, Bali, and Azerbaijan.',
+      whyTitle: 'Why Choose Tarland Travel?',
       whySubtitle: 'Transparent pricing, official licensing, and 24/7 concierge care on every trip.',
       whyKicker: 'Our Advantages',
       whyItems: [
@@ -1258,7 +1258,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       destSwiss: 'Switzerland',
       destTurkey: 'Turkey',
       testimonialsTitle: 'Traveler Stories',
-      testimonialsSubtitle: 'Verified reviews from over 25,000 happy MyTravel guests.',
+      testimonialsSubtitle: 'Verified reviews from over 25,000 happy Tarland Travel guests.',
       testimonialsKicker: 'Testimonials',
       blogTitle: 'Latest Travel Journal',
       blogSubtitle: 'Visa guides, seasonal itineraries, and insider tips from our experts.',
@@ -1296,7 +1296,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     },
     about: {
       seoTitle: 'About Us',
-      seoDesc: 'MyTravel — IATA accredited premier travel agency operating in Baku since 2016.',
+      seoDesc: 'Tarland Travel — IATA accredited premier travel agency operating in Baku since 2016.',
       heroKicker: 'Trusted Local Travel Agency',
       heroTitle: 'Your Trusted Guide to Discovering the World',
       directConsultBtn: 'Get Direct Advice',
@@ -1341,7 +1341,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
         },
       ],
       timelineKicker: 'Our Milestones',
-      timelineTitle: 'MyTravel Over the Years',
+      timelineTitle: 'Tarland Travel Over the Years',
       timeline: [
         {
           year: '2016',
@@ -1574,7 +1574,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     },
     contact: {
       seoTitle: 'Contact',
-      seoDesc: 'MyTravel Baku Head Office — 142 Nizami Street. 24/7 WhatsApp support and custom tour requests.',
+      seoDesc: 'Tarland Travel Baku Head Office — 142 Nizami Street. 24/7 WhatsApp support and custom tour requests.',
       heroBadge: '24/7 Professional Support',
       heroTitlePre: 'Get in ',
       heroTitleAccent: 'Touch',
@@ -1627,7 +1627,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       writeWhatsappNowBtn: 'Message via WhatsApp',
       waDirectTitle: 'Direct WhatsApp Inquiry',
       officeLocationKicker: 'Head Office Location',
-      headOfficeName: 'MyTravel Head Office',
+      headOfficeName: 'Tarland Travel Head Office',
       nearbyMetro: 'Nearest metro: 28 May & Sahil stations (6 min walk)',
       parkingNote: 'Guest parking is available directly outside our office.',
       guestLoungeTitle: 'Our Baku Guest Lounge',
@@ -1684,7 +1684,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       contactTitle: 'Contact & Newsletter',
       privacy: 'Privacy Policy',
       terms: 'Terms of Use',
-      rights: '© 2026 MyTravel. All rights reserved.',
+      rights: '© 2026 Tarland Travel. All rights reserved.',
       visaSupport: 'Visa Support',
       telLabel: 'Tel:',
       newsletterHeading: 'Deals & Campaign Newsletter',
@@ -1781,7 +1781,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       closeMenu: 'Закрыть меню',
       mainMenuAria: 'Главное меню',
       mobileMenuAria: 'Мобильное меню',
-      homeAria: 'MyTravel — Главная',
+      homeAria: 'Tarland Travel — Главная',
       quickOrderTitle: 'Общий заказ тура и поездки',
     },
     common: {
@@ -1842,8 +1842,8 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     home: {
       seoTitle: 'Главная — Зарубежные и внутренние туры',
       seoDesc:
-        'MyTravel — премиальные туры из Баку в Европу, Дубай, Турцию, на Бали и по регионам Азербайджана.',
-      whyTitle: 'Почему MyTravel?',
+        'Tarland Travel — премиальные туры из Баку в Европу, Дубай, Турцию, на Бали и по регионам Азербайджана.',
+      whyTitle: 'Почему Tarland Travel?',
       whySubtitle: 'Прозрачные цены, официальная лицензия и поддержка 24/7.',
       whyKicker: 'Преимущества',
       whyItems: [
@@ -1924,7 +1924,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     },
     about: {
       seoTitle: 'О нас',
-      seoDesc: 'MyTravel — аккредитованное IATA премиальное туристическое агентство в Баку с 2016 года.',
+      seoDesc: 'Tarland Travel — аккредитованное IATA премиальное туристическое агентство в Баку с 2016 года.',
       heroKicker: 'Надёжное локальное турагентство',
       heroTitle: 'Ваш надёжный гид в открытии мира',
       directConsultBtn: 'Получить консультацию',
@@ -1969,7 +1969,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
         },
       ],
       timelineKicker: 'Путь развития',
-      timelineTitle: 'MyTravel в цифрах и датах',
+      timelineTitle: 'Tarland Travel в цифрах и датах',
       timeline: [
         {
           year: '2016',
@@ -2202,7 +2202,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     },
     contact: {
       seoTitle: 'Контакты',
-      seoDesc: 'Главный офис MyTravel в Баку — ул. Низами 142. Поддержка 24/7 и подбор туров.',
+      seoDesc: 'Главный офис Tarland Travel в Баку — ул. Низами 142. Поддержка 24/7 и подбор туров.',
       heroBadge: 'Профессиональная поддержка 24/7',
       heroTitlePre: 'Свяжитесь ',
       heroTitleAccent: 'с нами',
@@ -2256,7 +2256,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       writeWhatsappNowBtn: 'Написать в WhatsApp сейчас',
       waDirectTitle: 'Прямое обращение в WhatsApp',
       officeLocationKicker: 'Расположение офиса',
-      headOfficeName: 'Главный офис MyTravel',
+      headOfficeName: 'Главный офис Tarland Travel',
       nearbyMetro: 'Ближайшие станции метро: 28 Мая и Сахиль (6 мин пешком)',
       parkingNote: 'Для гостей доступна парковка перед офисом.',
       guestLoungeTitle: 'Наш гостевой зал в Баку',
@@ -2313,7 +2313,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       contactTitle: 'Контакты и рассылка',
       privacy: 'Политика конфиденциальности',
       terms: 'Условия использования',
-      rights: '© 2026 MyTravel. Все права защищены.',
+      rights: '© 2026 Tarland Travel. Все права защищены.',
       visaSupport: 'Визовая поддержка',
       telLabel: 'Тел.:',
       newsletterHeading: 'Рассылка акций и скидок',
@@ -2410,7 +2410,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       closeMenu: 'Menüyü kapat',
       mainMenuAria: 'Ana menü',
       mobileMenuAria: 'Mobil menü',
-      homeAria: 'MyTravel — Ana Sayfa',
+      homeAria: 'Tarland Travel — Ana Sayfa',
       quickOrderTitle: 'Genel Tur & Seyahat Siparişi',
     },
     common: {
@@ -2471,8 +2471,8 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     home: {
       seoTitle: 'Ana Sayfa — Yurt Dışı ve Yurt İçi Turlar',
       seoDesc:
-        'MyTravel — Bakü çıkışlı Avrupa, Dubai, Türkiye, Bali ve Azerbaycan bölgelerine premium turlar ve paketler.',
-      whyTitle: 'Neden MyTravel?',
+        'Tarland Travel — Bakü çıkışlı Avrupa, Dubai, Türkiye, Bali ve Azerbaycan bölgelerine premium turlar ve paketler.',
+      whyTitle: 'Neden Tarland Travel?',
       whySubtitle: 'Şeffaf fiyatlandırma, resmi garanti ve 7/24 kişisel destek.',
       whyKicker: 'Avantajlarımız',
       whyItems: [
@@ -2553,7 +2553,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     },
     about: {
       seoTitle: 'Hakkımızda',
-      seoDesc: 'MyTravel — 2016’dan bu yana Bakü’de faaliyet gösteren IATA akrediteli premium turizm acentesi.',
+      seoDesc: 'Tarland Travel — 2016’dan bu yana Bakü’de faaliyet gösteren IATA akrediteli premium turizm acentesi.',
       heroKicker: 'Güvenilir Yerel Turizm Acentesi',
       heroTitle: 'Dünyayı Keşfetmeniz İçin Güvenilir Rehberiniz',
       directConsultBtn: 'Doğrudan Danışmanlık Alın',
@@ -2598,7 +2598,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
         },
       ],
       timelineKicker: 'Gelişim Yolculuğumuz',
-      timelineTitle: 'Rakamlarla MyTravel',
+      timelineTitle: 'Rakamlarla Tarland Travel',
       timeline: [
         {
           year: '2016',
@@ -2832,7 +2832,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
     contact: {
       seoTitle: 'İletişim',
       seoDesc:
-        'MyTravel Bakü Merkez Ofisi — Nizami Caddesi 142. 7/24 WhatsApp desteği ve özel tur talepleri.',
+        'Tarland Travel Bakü Merkez Ofisi — Nizami Caddesi 142. 7/24 WhatsApp desteği ve özel tur talepleri.',
       heroBadge: '7/24 Profesyonel Destek Hizmeti',
       heroTitlePre: 'Bizimle ',
       heroTitleAccent: 'İletişime',
@@ -2886,7 +2886,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       writeWhatsappNowBtn: 'WhatsApp ile hemen yazın',
       waDirectTitle: 'WhatsApp Doğrudan Başvuru',
       officeLocationKicker: 'Merkez Ofis Konumu',
-      headOfficeName: 'MyTravel Merkez Ofisi',
+      headOfficeName: 'Tarland Travel Merkez Ofisi',
       nearbyMetro: 'Yakın metro: 28 May ve Sahil istasyonları (6 dk yürüme)',
       parkingNote: 'Misafirlerimiz için ofis önünde otopark mevcuttur.',
       guestLoungeTitle: 'Bakü Misafir Salonumuz',
@@ -2943,7 +2943,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiDictionary> = {
       contactTitle: 'İletişim & Bülten',
       privacy: 'Gizlilik Politikası',
       terms: 'Kullanım Şartları',
-      rights: '© 2026 MyTravel. Tüm hakları saklıdır.',
+      rights: '© 2026 Tarland Travel. Tüm hakları saklıdır.',
       visaSupport: 'Vize Desteği',
       telLabel: 'Tel:',
       newsletterHeading: 'Kampanya ve Fırsat Bülteni',

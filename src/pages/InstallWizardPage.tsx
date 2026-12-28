@@ -92,7 +92,7 @@ export const InstallWizardPage: React.FC = () => {
   const [showPassword, setShowPassword] = useState(false);
 
   // Step 5: Site Settings
-  const [siteName, setSiteName] = useState('MyTravel');
+  const [siteName, setSiteName] = useState('Tarland Travel');
   const [siteUrl, setSiteUrl] = useState(() =>
     typeof window !== 'undefined' ? window.location.origin : 'https://mytravel.az'
   );
@@ -421,8 +421,8 @@ export const InstallWizardPage: React.FC = () => {
   return (
     <div className="mobile-center-shell min-h-screen bg-[#17152d] text-white px-4 py-6 sm:p-8">
       <SeoUpdater
-        title="Web Kurulum Sihirbazı — MyTravel"
-        description="MyTravel platformu adım adım veritabanı, yönetici ve site ayarları kurulum sihirbazı."
+        title="Web Kurulum Sihirbazı — Tarland Travel"
+        description="Tarland Travel platformu adım adım veritabanı, yönetici ve site ayarları kurulum sihirbazı."
       />
 
       <div className="w-full max-w-2xl mx-auto space-y-5">

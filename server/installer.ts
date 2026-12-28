@@ -564,7 +564,7 @@ export function buildEnvFileContent(params: {
   }
 
   const lines: string[] = [
-    '# MyTravel Kurulum Sihirbazı tarafından oluşturuldu',
+    '# Tarland Travel Kurulum Sihirbazı tarafından oluşturuldu',
     `# Tarih: ${new Date().toISOString()}`,
     '',
   ];

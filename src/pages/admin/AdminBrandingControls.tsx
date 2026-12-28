@@ -193,7 +193,7 @@ export const AdminLogosEditor: React.FC<{
   };
 
   const mediaOptions = [
-    { value: DEFAULT_BRAND_LOGO_URL, label: 'MyTravel İkonu (Defolt)' },
+    { value: DEFAULT_BRAND_LOGO_URL, label: 'Tarland Travel İkonu (Defolt)' },
     ...media
       .filter((m) => m.url !== DEFAULT_BRAND_LOGO_URL)
       .map((m) => ({ value: m.url, label: m.title })),
@@ -290,12 +290,12 @@ export const AdminLogosEditor: React.FC<{
               type="text"
               value={rawBrandText}
               onChange={(e) => updateLogos({ brandText: e.target.value })}
-              placeholder={draft.siteName || 'MyTravel'}
+              placeholder={draft.siteName || 'Tarland Travel'}
               data-testid="logo-brand-text-input"
               className="input-brand w-full px-3 py-2 text-xs font-semibold"
             />
             <p className="text-[11px] text-[#8a88a0] mt-1">
-              Boş qalarsa avtomatik Sayt adı ({draft.siteName || 'MyTravel'}) göstəriləcək.
+              Boş qalarsa avtomatik Sayt adı ({draft.siteName || 'Tarland Travel'}) göstəriləcək.
             </p>
           </div>
 
