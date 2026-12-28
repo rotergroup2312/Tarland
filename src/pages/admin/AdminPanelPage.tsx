@@ -540,11 +540,11 @@ export const AdminPanelPage: React.FC = () => {
 
       {/* Dark Brand Sidebar */}
       <aside
-        className={`fixed lg:sticky top-0 left-0 z-50 h-screen w-68 bg-[#17152d] text-white flex flex-col transition-transform duration-200 ${
+        className={`fixed inset-y-0 left-0 z-50 h-dvh w-68 bg-[#17152d] text-white flex flex-col border-r border-white/8 transition-transform duration-200 ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         }`}
       >
-        <div className="px-4 py-4 border-b border-white/10 flex items-center justify-between gap-2">
+        <div className="px-4 py-4 border-b border-white/10 flex items-center justify-between gap-2 shrink-0">
           <button
             type="button"
             onClick={() => navigate('/')}
@@ -566,7 +566,7 @@ export const AdminPanelPage: React.FC = () => {
           </button>
         </div>
 
-        <nav className="flex-1 overflow-y-auto px-3 py-4 space-y-1">
+        <nav className="flex-1 min-h-0 overflow-y-auto px-3 py-4 space-y-1 admin-sidebar-scroll">
           {allowedNavItems.map((item) => {
             const Icon = item.icon;
             const active = section === item.id;
@@ -610,7 +610,7 @@ export const AdminPanelPage: React.FC = () => {
           })}
         </nav>
 
-        <div className="p-4 border-t border-white/10 space-y-2">
+        <div className="p-4 border-t border-white/10 space-y-2 shrink-0">
           <div className="px-3 py-2 rounded-xl bg-[#1f1c3b] text-xs">
             <p className="font-semibold text-white truncate">
               {authUser?.fullName || (isDemoAdmin ? 'Demo Administrator' : 'Heyət')}
@@ -641,7 +641,7 @@ export const AdminPanelPage: React.FC = () => {
       </aside>
 
       {/* Main Content Workspace */}
-      <div className="flex-1 min-w-0 flex flex-col">
+      <div className="flex-1 min-w-0 flex flex-col lg:pl-68">
         {/* Top Utility Header */}
         <header className="sticky top-0 z-30 bg-white border-b border-[#17152d]/8 px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
